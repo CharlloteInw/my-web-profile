@@ -75,5 +75,5 @@ ul li {
 
 ul li:hover {
     background-color: #f3d5bd;
-    transform: scale(1.03);
+    transform: scale(1.03); 
 }
